@@ -1,0 +1,2 @@
+# GEMINI.MD
+gemini
